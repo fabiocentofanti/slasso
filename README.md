@@ -9,6 +9,7 @@
 status](https://github.com/fabiocentofanti/slasso/workflows/R-CMD-check/badge.svg)](https://github.com/fabiocentofanti/slasso/actions)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/slasso)](https://CRAN.R-project.org/package=slasso)
+[![R-CMD-check](https://github.com/fabiocentofanti/slasso/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/fabiocentofanti/slasso/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 The package **slasso** implements the smooth LASSO estimator (S-LASSO)
