@@ -6,14 +6,14 @@
 \alias{slasso-package}
 \title{Smooth LASSO Estimator for the Function-on-Function Linear Regression Model}
 \description{
-Implements the Smooth LASSO Estimator for the Function-on-Function Linear Regression Model described in Centofanti et al. (2020) <arXiv:2007.00529>.
+Implements the smooth LASSO estimator for the function-on-function linear regression model described in Centofanti et al. (2022) \doi{10.1016/j.csda.2022.107556}.
 }
 \details{
 \tabular{ll}{
 Package: \tab slasso\cr
 Type: \tab Package\cr
-Version: \tab 1.0.0 \cr
-Date: \tab  2021-10-13 \cr
+Version: \tab 1.0.1 \cr
+Date: \tab  2026-01-16 \cr
 License: \tab GPL (>= 3)\cr
 }
 }
@@ -42,9 +42,9 @@ plot(mod_slasso)
 }
 }
 \references{
-Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-\emph{arXiv preprint arXiv:2007.00529}.
+Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+Smooth lasso estimator for the function-on-function linear regression model.
+\emph{Computational Statistics & Data Analysis}, 176, 107556.
 }
 \seealso{
 \code{\link{slasso.fr}},  \code{\link{slasso.fr_cv}}

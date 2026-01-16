@@ -6,14 +6,14 @@
 <!-- badges: start -->
 
 [![R build
-status](https://github.com/unina-sfere/slasso/workflows/R-CMD-check/badge.svg)](https://github.com/unina-sfere/slasso/actions)
+status](https://github.com/fabiocentofanti/slasso/workflows/R-CMD-check/badge.svg)](https://github.com/fabiocentofanti/slasso/actions)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/slasso)](https://CRAN.R-project.org/package=slasso)
 <!-- badges: end -->
 
 The package **slasso** implements the smooth LASSO estimator (S-LASSO)
 for the Function-on-Function linear regression model proposed by
-Centofanti et al. (2020). The S-LASSO estimator is able to increase the
+Centofanti et al. (2022). The S-LASSO estimator is able to increase the
 interpretability of the model, by better locating regions where the
 coefficient function is zero, and to smoothly estimate non-zero values
 of the coefficient function. The sparsity of the estimator is ensured by
@@ -22,17 +22,19 @@ coefficient function, while the smoothness is provided by two roughness
 penalties that penalize the curvature of the final estimator. The
 package comprises two main functions `slasso.fr` and `slasso.fr_cv`. The
 former implements the S-LASSO estimator for fixed tuning parameters of
-the smoothness penalties *λ*<sub>*s*</sub> and *λ*<sub>*t*</sub>, and
-tuning parameter of the functional LASSO penalty *λ*<sub>*L*</sub>. The
-latter executes the K-fold cross-validation procedure described in
-Centofanti et al. (2020) to choose *λ*<sub>*L*</sub>, *λ*<sub>*s*</sub>,
-and *λ*<sub>*t*</sub>.
+the smoothness penalties $\lambda_s$ and $\lambda_t$, and tuning
+parameter of the functional LASSO penalty $\lambda_L$. The latter
+executes the K-fold cross-validation procedure described in Centofanti
+et al. (2022) to choose $\lambda_L$, $\lambda_s$, and $\lambda_t$.
 
 ## Installation
 
 <!-- You can install the released version of slasso from [CRAN](https://CRAN.R-project.org) with: -->
+
 <!-- ``` r -->
+
 <!-- install.packages("slasso") -->
+
 <!-- ``` -->
 
 The development version can be installed from
@@ -48,7 +50,7 @@ devtools::install_github("unina-sfere/slasso")
 This is a basic example which shows you how to apply the two main
 functions `slasso.fr` and `slasso.fr_cv` on a synthetic dataset
 generated as described in the simulation study of Centofanti et
-al. (2020).
+al. (2022).
 
 We start by loading and attaching the **slasso** package.
 
@@ -72,8 +74,8 @@ basis_s <- fda::create.bspline.basis(domain,breaks=breaks_s)
 basis_t <- fda::create.bspline.basis(domain,breaks=breaks_t)
 ```
 
-To apply `slasso.fr_cv`, sequences of *λ*<sub>*L*</sub>,
-*λ*<sub>*s*</sub>, and *λ*<sub>*t*</sub> should be defined.
+To apply `slasso.fr_cv`, sequences of $\lambda_L$, $\lambda_s$, and
+$\lambda_t$ should be defined.
 
 ``` r
 lambda_L_vec=10^seq(0,1,by=0.1) 
@@ -96,12 +98,12 @@ plot(mod_slasso_cv)
 ```
 
 <img src="./man/Figures/mod_cv.png" width="100%" /> By using the model
-selection method described in Centofanti et al. (2020), the optimal
-values of *λ*<sub>*L*</sub>, *λ*<sub>*s*</sub>, and *λ*<sub>*t*</sub>,
-are 3.98, 10<sup> − 5</sup>, and 10<sup> − 5</sup>, respectively.
+selection method described in Centofanti et al. (2022), the optimal
+values of $\lambda_L$, $\lambda_s$, and $\lambda_t$, are $3.98$,
+$10^{-5}$, and $10^{-5}$, respectively.
 
-Finally, `sasfclust` is applied with *λ*<sub>*L*</sub>,
-*λ*<sub>*s*</sub>, and *λ*<sub>*t*</sub> fixed to their optimal values.
+Finally, `sasfclust` is applied with $\lambda_L$, $\lambda_s$, and
+$\lambda_t$ fixed to their optimal values.
 
 ``` r
 mod_slasso<-slasso.fr(Y_fd = Y_fd,X_fd=X_fd,basis_s=basis_s,basis_t=basis_t,
@@ -119,6 +121,6 @@ plot(mod_slasso)
 
 # References
 
--   Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-    Smooth LASSO Estimator for the Function-on-Function Linear
-    Regression Model. *arXiv preprint arXiv:2007.00529*.
+- Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022). Smooth
+  lasso estimator for the function-on-function linear regression model.
+  *Computational Statistics & Data Analysis*, 176, 107556.

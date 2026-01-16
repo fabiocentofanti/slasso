@@ -27,14 +27,14 @@ A list containing the following arguments:
 \code{clus}: True cluster membership vector.
 }
 \description{
-Generate synthetic data as in the simulation study of Centofanti et al. (2020).
+Generate synthetic data as in the simulation study of Centofanti et al. (2022).
 }
 \examples{
 library(slasso)
 data<-simulate_data("Scenario II",n_obs=150)
 }
 \references{
-Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-\emph{arXiv preprint arXiv:2007.00529}.
+Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+Smooth lasso estimator for the function-on-function linear regression model.
+\emph{Computational Statistics & Data Analysis}, 176, 107556.
 }

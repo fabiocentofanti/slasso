@@ -78,9 +78,9 @@ mod_slasso<-slasso.fr(Y_fd = Y_fd,X_fd=X_fd,basis_s=basis_s,basis_t=basis_t,
 lambda_L = -1.5,lambda_s =-8,lambda_t = -7,B0 =NULL,invisible=1,max_iterations=10)
 }
 \references{
-Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-\emph{arXiv preprint arXiv:2007.00529}.
+Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+Smooth lasso estimator for the function-on-function linear regression model.
+\emph{Computational Statistics & Data Analysis}, 176, 107556.
 }
 \seealso{
 \code{\link{slasso.fr_cv}}

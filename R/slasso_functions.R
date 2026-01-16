@@ -38,9 +38,9 @@
 #'
 #' @export
 #' @references
-#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-#' Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-#' \emph{arXiv preprint arXiv:2007.00529}.
+#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+#' Smooth lasso estimator for the function-on-function linear regression model.
+#' \emph{Computational Statistics & Data Analysis}, 176, 107556.
 #' @examples
 #' library(slasso)
 #' data<-simulate_data("Scenario II",n_obs=150)
@@ -162,9 +162,9 @@ slasso.fr<-function(Y_fd,X_fd,basis_s,basis_t,
 #'}
 #' @export
 #' @references
-#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-#' Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-#' \emph{arXiv preprint arXiv:2007.00529}.
+#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+#' Smooth lasso estimator for the function-on-function linear regression model.
+#' \emph{Computational Statistics & Data Analysis}, 176, 107556.
 #' @seealso \code{\link{slasso.fr}}
 #' @examples
 #' library(slasso)
@@ -338,7 +338,7 @@ slasso.fr_cv<-function(Y_fd,X_fd,basis_s,basis_t,K=10,kss_rule_par=0.5,
 
 
 #' @title Simulate data through the function-on-function linear regression model
-#' @description Generate synthetic data as in the simulation study of Centofanti et al. (2020).
+#' @description Generate synthetic data as in the simulation study of Centofanti et al. (2022).
 #' @param scenario A  character strings indicating the scenario considered. It could be "Scenario I", "Scenario II", "Scenario III", and "Scenario IV".
 #' @param n_obs Number of observations.
 #' @param type_x  Covariate generating mechanism, either Bspline or Brownian.
@@ -356,9 +356,9 @@ slasso.fr_cv<-function(Y_fd,X_fd,basis_s,basis_t,K=10,kss_rule_par=0.5,
 #'
 #' @export
 #' @references
-#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-#' Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-#' \emph{arXiv preprint arXiv:2007.00529}.
+#' Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+#' Smooth lasso estimator for the function-on-function linear regression model.
+#' \emph{Computational Statistics & Data Analysis}, 176, 107556.
 #' @examples
 #' library(slasso)
 #' data<-simulate_data("Scenario II",n_obs=150)

@@ -82,9 +82,9 @@ lambda_L_vec=seq(0,1,by=1),lambda_s_vec=c(-9),lambda_t_vec=-7,B0=NULL,
 max_iterations=10,K=2,invisible=1,ncores=1)
 }
 \references{
-Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2020).
-Smooth LASSO Estimator for the Function-on-Function Linear Regression Model.
-\emph{arXiv preprint arXiv:2007.00529}.
+Centofanti, F., Fontana, M., Lepore, A., & Vantini, S. (2022).
+Smooth lasso estimator for the function-on-function linear regression model.
+\emph{Computational Statistics & Data Analysis}, 176, 107556.
 }
 \seealso{
 \code{\link{slasso.fr}}

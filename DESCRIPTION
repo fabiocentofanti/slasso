@@ -1,19 +1,16 @@
 Package: slasso
 Type: Package
 Title: S-LASSO Estimator for the Function-on-Function Linear Regression
-Version: 1.0.0.9000
+Version: 1.0.1
 Authors@R: c(
     person("Fabio", "Centofanti", 
-      email = "fabio.centofanti@unina.it", 
-      role = c("cre","aut")),
-    person("Antonio", "Lepore", role = c("aut")), 
-    person("Simone", "Vantini", role = c("aut")), 
-    person("Matteo", "Fontana", role = c("aut"))
+      email = "fabio.centofanti@kuleuven.be", 
+      role = c("cre","aut"))
     )
-Description:  Implements the smooth LASSO estimator for the function-on-function linear regression model described in Centofanti et al. (2020) <arXiv:2007.00529>.
+Description: Implements the smooth LASSO estimator for the function-on-function linear regression model described in Centofanti et al. (2022) <doi:10.1016/j.csda.2022.107556>.
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.1.2
+RoxygenNote: 7.3.2
 LinkingTo: 
     Rcpp, RcppArmadillo
 Depends:
@@ -30,8 +27,8 @@ Imports:
      plot3D,
      methods,
      cxxfunplus
-URL: https://github.com/unina-sfere/slasso
-BugReports: https://github.com/unina-sfere/slasso
+URL: https://github.com/fabiocentofanti/slasso
+BugReports: https://github.com/fabiocentofanti/slasso
 SystemRequirements: GNU make
 Suggests: 
     knitr,

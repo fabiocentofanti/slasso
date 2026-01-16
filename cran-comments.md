@@ -5,8 +5,8 @@
 * Github Actions (macOS): release
 
 ## R CMD check results
+0 errors | 0 warnings | 0 notes
 
-0 errors | 0 warnings | 2 note
-
-* This is a new release.
-* Check: package dependencies, Result: NOTE Package in Depends/Imports which should probably only be in LinkingTo: 'RcppArmadillo'. RccpArmadillo in the Imports field is needed to succesfully call cxxfunctionplus2 in the zzz.R file for multiple architecture installation.
+## Comments
+This submission is a patch update correcting a CRAN NOTE related to the explicit specification of the C++ standard (CXX11).
+The C++ standard specification has been removed, allowing the default C++17 standard to be used, as recommended by CRAN.
