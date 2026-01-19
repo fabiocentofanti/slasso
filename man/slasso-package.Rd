@@ -13,7 +13,7 @@ Implements the smooth LASSO estimator for the function-on-function linear regres
 Package: \tab slasso\cr
 Type: \tab Package\cr
 Version: \tab 1.0.1 \cr
-Date: \tab  2026-01-16 \cr
+Date: \tab  2026-01-19 \cr
 License: \tab GPL (>= 3)\cr
 }
 }

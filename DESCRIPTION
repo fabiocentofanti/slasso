@@ -27,7 +27,7 @@ Imports:
      methods,
      cxxfunplus
 URL: https://github.com/fabiocentofanti/slasso
-BugReports: https://github.com/fabiocentofanti/slasso
+BugReports: https://github.com/fabiocentofanti/slasso/issues
 SystemRequirements: GNU make
 Suggests: 
     knitr,
